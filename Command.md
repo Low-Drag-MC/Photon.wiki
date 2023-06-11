@@ -1,0 +1,34 @@
+## Base Commands
+* `/photon particle_editor`: open the particle editor.
+* `/photon_client clear_particles`: remove all photon particles.
+* `/photon_client clear_fx_cache`: clear cache of photon fx. (you should call it, if you make changes to an existing FX file).
+
+## Binding Commands
+Use these commands to emit particles to a given position of bind it to an entiy.
+
+prefix: `/photon fx fxFile ... [offset(3*number)] [delay] [force death] [allow multi] ...`
+
+details:
+* `fxFile` - the resource location of fx file. (e.g. `mod_id:filename` => `assets/mod_id/fx/filename.fx`)
+* `offset` - emitter offset based on basic position in three number. `[default value: 0 0 0]`
+* `delay` - emitting delay time. `[default value: 0]`
+* `force death` - whether to remove all particles directly when the bound object invalid or natural death. for example, if `false`, emitter will notify and wait all particle death when the block invalid. if `true`, emitter will remove and particles from rendering and ticking immediately when the block invalid.  `[default value: false]`
+* `allow multi` - Allows multiple identical effects (same effect name) to be bound to a same object. `[default value: false]`
+
+### Binding a Block 
+format: `/photon fx fxFile block position(3*number) [offset(3*number)] [delay] [force death] [allow multi] [check state]`
+
+example: `/photon fx photon:fire block ~ ~ ~ 0 0 0 0 false false false`
+
+details:
+* `position` - block position in three number. (required)
+* `check state` - check blockstate same. if `false`, effect will be invalid when the block change. if `true`, even state changes will trigger invalid. `[default value: false]`
+
+### Binding a Entity
+format: `/photon fx fxFile entity entities(entity selector) [offset(3*number)] [delay] [force death] [allow multi]`
+
+example: `/photon fx photon:fire entity @e[type=minecraft:minecart, distance=..1] 0 0.5 0 0 false false false`
+
+details:
+* `entities` - entities selector as vanilla command. (required)
+
