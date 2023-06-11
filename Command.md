@@ -25,7 +25,7 @@ details:
 * `position (required)` - block position in three number.
 * `check state` - check blockstate same. if `false`, effect will be invalid when the block change. if `true`, even state changes will trigger invalid. `[default value: false]`
 
-### Binding a Entity
+### Binding Entities
 format: `/photon fx fxFile entity entities(entity selector) [offset(3*number)] [delay] [force death] [allow multi]`
 
 example: `/photon fx photon:fire entity @e[type=minecraft:minecart, distance=..1] 0 0.5 0 0 false false false`
