@@ -9,11 +9,11 @@ Use these commands to emit particles to a given position of bind it to an entiy.
 prefix: `/photon fx fxFile ... [offset(3*number)] [delay] [force death] [allow multi] ...`
 
 details:
-* `fxFile` - the resource location of fx file. (e.g. `mod_id:filename` => `assets/mod_id/fx/filename.fx`)
-* `offset` - emitter offset based on basic position in three number. `[default value: 0 0 0]`
-* `delay` - emitting delay time. `[default value: 0]`
-* `force death` - whether to remove all particles directly when the bound object invalid or natural death. for example, if `false`, emitter will notify and wait all particle death when the block invalid. if `true`, emitter will remove and particles from rendering and ticking immediately when the block invalid.  `[default value: false]`
-* `allow multi` - Allows multiple identical effects (same effect name) to be bound to a same object. `[default value: false]`
+* `fxFile (required)` - the resource location of fx file. (e.g. `mod_id:filename` => `assets/mod_id/fx/filename.fx`)
+* `offset [default value: 0 0 0]` - emitter offset based on basic position in three number.
+* `delay [default value: 0]` - emitting delay time.
+* `force death [default value: false]` - whether to remove all particles directly when the bound object invalid or natural death. for example, if `false`, emitter will notify and wait all particle death when the block invalid. if `true`, emitter will remove and particles from rendering and ticking immediately when the block invalid.
+* `allow multi [default value: false]` - Allows multiple identical effects (same effect name) to be bound to a same object.
 
 ### Binding a Block 
 format: `/photon fx fxFile block position(3*number) [offset(3*number)] [delay] [force death] [allow multi] [check state]`
@@ -21,7 +21,7 @@ format: `/photon fx fxFile block position(3*number) [offset(3*number)] [delay] [
 example: `/photon fx photon:fire block ~ ~ ~ 0 0 0 0 false false false`
 
 details:
-* `position` - block position in three number. (required)
+* `position (required)` - block position in three number.
 * `check state` - check blockstate same. if `false`, effect will be invalid when the block change. if `true`, even state changes will trigger invalid. `[default value: false]`
 
 ### Binding a Entity
@@ -30,5 +30,5 @@ format: `/photon fx fxFile entity entities(entity selector) [offset(3*number)] [
 example: `/photon fx photon:fire entity @e[type=minecraft:minecart, distance=..1] 0 0.5 0 0 false false false`
 
 details:
-* `entities` - entities selector as vanilla command. (required)
+* `entities (required)` - entities selector as vanilla command.
 
