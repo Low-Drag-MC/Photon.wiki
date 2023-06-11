@@ -6,10 +6,11 @@
 ## Binding Commands
 Use these commands to emit particles to a given position of bind it to an entiy.
 
-prefix: `/photon fx fxFile ... [offset(3*number)] [delay] [force death] [allow multi] ...`
+prefix: `/photon fx fxFile type ... [offset(3*number)] [delay] [force death] [allow multi] ...`
 
 details:
 * `fxFile (required)` - the resource location of fx file. (e.g. `mod_id:filename` => `assets/mod_id/fx/filename.fx`)
+* `type(required)` - `block` or `entity`.
 * `offset [default value: 0 0 0]` - emitter offset based on basic position in three number.
 * `delay [default value: 0]` - emitting delay time.
 * `force death [default value: false]` - whether to remove all particles directly when the bound object invalid or natural death. for example, if `false`, emitter will notify and wait all particle death when the block invalid. if `true`, emitter will remove and particles from rendering and ticking immediately when the block invalid.
