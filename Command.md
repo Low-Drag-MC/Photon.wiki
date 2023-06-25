@@ -23,7 +23,7 @@ example: `/photon fx photon:fire block ~ ~ ~ 0 0 0 0 false false false`
 
 details:
 * `position (required)` - block position in three number.
-* `check state` - check blockstate same. if `false`, effect will be invalid when the block change. if `true`, even state changes will trigger invalid. `[default value: false]`
+* `check state` - check blockstate same. if `false`, effect will be invalid when the block change. If `true`, effect will also be invalid when its states changed. `[default value: false]`
 
 ### Binding Entities
 format: `/photon fx fxFile entity entities(entity selector) [offset(3*number)] [delay] [force death] [allow multi]`
