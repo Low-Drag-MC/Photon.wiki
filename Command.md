@@ -4,7 +4,7 @@
 * `/photon_client clear_fx_cache`: clear cache of photon fx. (you should call it, if you make changes to an existing FX file).
 
 ## Binding Commands
-Use these commands to emit particles to a given position of bind it to an entiy.
+Use these commands to emit particles to a given position or bind it to an entiy.
 
 prefix: `/photon fx fxFile type ... [offset(3*number)] [delay] [force death] [allow multi] ...`
 
