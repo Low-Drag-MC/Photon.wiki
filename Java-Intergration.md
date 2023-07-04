@@ -1,4 +1,4 @@
-### How to load the effect files?
+### How to load and use the effect files?
 ```java
 FX fx = FXHelper.getFX(new ResourceLocation("photon:fire"));
 // bind it to a block
