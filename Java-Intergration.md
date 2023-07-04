@@ -1,4 +1,4 @@
-### How to load and use the effect files?
+## How to load and use the effect files?
 ```java
 FX fx = FXHelper.getFX(new ResourceLocation("photon:fire"));
 // bind it to a block
@@ -7,7 +7,7 @@ new BlockEffect(fx, level, pos).start();
 new EntityEffect(fx, level, entity).start();
 ```
 
-### Implement your own`IFXEffect` to manage the lifecycle of your photon effects.
+## Implement your own`IFXEffect` to manage the lifecycle of your photon effects.
 Sometimes, you wanna control the effect you have with additional logic.
 You can implement the `IFXEffect` and do what you want. 
 
