@@ -1,3 +1,30 @@
+## Development Environment
+```gradle
+repositories {
+    maven { url = "https://maven.firstdarkdev.xyz/snapshots" } // LDLib, Photon
+}
+```
+# Fabric
+```gradle
+dependencies {
+    modImplementation("com.lowdragmc.photon:photon-fabric-1.20.1:1.0.4.b") { transitive = false }
+    modImplementation("com.lowdragmc.ldlib:ldlib-fabric-1.20.1:1.0.10.b") { transitive = false }
+}
+```
+# Forge
+```gradle
+dependencies {
+    implementation fg.deobf("com.lowdragmc.photon:photon-forge-1.20.1:1.0.4.b") { transitive = false }
+    implementation fg.deobf("com.lowdragmc.ldlib:ldlib-forge-1.20.1:1.0.10.b") { transitive = false }
+}
+```
+# Architectury (Common)
+```gradle
+dependencies {
+    implementation fg.deobf("com.lowdragmc.photon:photon-common-1.20.1:1.0.4.b") { transitive = false }
+    implementation fg.deobf("com.lowdragmc.ldlib:ldlib-common-1.20.1:1.0.10.b") { transitive = false }
+}
+```
 ## How to load and use the effect files?
 ```java
 FX fx = FXHelper.getFX(new ResourceLocation("photon:fire"));
