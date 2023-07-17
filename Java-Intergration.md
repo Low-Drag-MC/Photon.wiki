@@ -4,21 +4,21 @@ repositories {
     maven { url = "https://maven.firstdarkdev.xyz/snapshots" } // LDLib, Photon
 }
 ```
-# Fabric
+### Fabric
 ```gradle
 dependencies {
     modImplementation("com.lowdragmc.photon:photon-fabric-1.20.1:1.0.4.b") { transitive = false }
     modImplementation("com.lowdragmc.ldlib:ldlib-fabric-1.20.1:1.0.10.b") { transitive = false }
 }
 ```
-# Forge
+### Forge
 ```gradle
 dependencies {
     implementation fg.deobf("com.lowdragmc.photon:photon-forge-1.20.1:1.0.4.b") { transitive = false }
     implementation fg.deobf("com.lowdragmc.ldlib:ldlib-forge-1.20.1:1.0.10.b") { transitive = false }
 }
 ```
-# Architectury (Common)
+### Architectury (Common)
 ```gradle
 dependencies {
     implementation fg.deobf("com.lowdragmc.photon:photon-common-1.20.1:1.0.4.b") { transitive = false }
