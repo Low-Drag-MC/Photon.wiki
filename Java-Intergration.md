@@ -21,8 +21,8 @@ dependencies {
 ### Architectury (Common)
 ```gradle
 dependencies {
-    implementation fg.deobf("com.lowdragmc.photon:photon-common-1.20.1:1.0.4.b") { transitive = false }
-    implementation fg.deobf("com.lowdragmc.ldlib:ldlib-common-1.20.1:1.0.10.b") { transitive = false }
+    implementation fg.deobf("com.lowdragmc.photon:photon-common-1.20.1:1.0.5") { transitive = false }
+    implementation fg.deobf("com.lowdragmc.ldlib:ldlib-common-1.20.1:1.0.13") { transitive = false }
 }
 ```
 ## How to load and use the effect files?
