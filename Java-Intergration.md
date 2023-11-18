@@ -7,22 +7,22 @@ repositories {
 ### Fabric
 ```gradle
 dependencies {
-    modImplementation("com.lowdragmc.photon:photon-fabric-1.20.1:1.0.5") { transitive = false }
-    modImplementation("com.lowdragmc.ldlib:ldlib-fabric-1.20.1:1.0.13") { transitive = false }
+    modImplementation("com.lowdragmc.photon:photon-fabric-1.20.1:{latest_version}") { transitive = false }
+    modImplementation("com.lowdragmc.ldlib:ldlib-fabric-1.20.1:1.{latest_version}") { transitive = false }
 }
 ```
 ### Forge
 ```gradle
 dependencies {
-    implementation fg.deobf("com.lowdragmc.photon:photon-forge-1.20.1:1.0.5") { transitive = false }
-    implementation fg.deobf("com.lowdragmc.ldlib:ldlib-forge-1.20.1:1.0.13") { transitive = false }
+    implementation fg.deobf("com.lowdragmc.photon:photon-forge-1.20.1:{latest_version}") { transitive = false }
+    implementation fg.deobf("com.lowdragmc.ldlib:ldlib-forge-1.20.1:{latest_version}") { transitive = false }
 }
 ```
 ### Architectury (Common)
 ```gradle
 dependencies {
-    implementation fg.deobf("com.lowdragmc.photon:photon-common-1.20.1:1.0.5") { transitive = false }
-    implementation fg.deobf("com.lowdragmc.ldlib:ldlib-common-1.20.1:1.0.13") { transitive = false }
+    implementation fg.deobf("com.lowdragmc.photon:photon-common-1.20.1:{latest_version}") { transitive = false }
+    implementation fg.deobf("com.lowdragmc.ldlib:ldlib-common-1.20.1:{latest_version}") { transitive = false }
 }
 ```
 ## How to load and use the effect files?
