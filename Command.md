@@ -6,7 +6,7 @@
 ## Binding Commands
 Use these commands to emit particles to a given position or bind it to an entiy.
 
-prefix: `/photon fx fxFile type ... [offset(3*number)] [delay] [force death] [allow multi] ...`
+prefix: `/photon fx fxFile type ... [offset(3*number)] [rotation(3*number)] [scale(3*number)] [delay] [force death] [allow multi] ...`
 
 details:
 * `fxFile (required)` - the resource location of fx file. (e.g. `mod_id:filename` => `assets/mod_id/fx/filename.fx`)
@@ -17,18 +17,18 @@ details:
 * `allow multi [default value: false]` - Allows multiple identical effects (same effect name) to be bound to a same object.
 
 ### Binding a Block 
-format: `/photon fx fxFile block position(3*number) [offset(3*number)] [delay] [force death] [allow multi] [check state]`
+format: `/photon fx fxFile block position(3*number) [offset(3*number)][rotation(3*number)] [scale(3*number)] [delay] [force death] [allow multi] [check state]`
 
-example: `/photon fx photon:fire block ~ ~ ~ 0 0 0 0 false false false`
+example: `/photon fx photon:fire block ~ ~ ~ 0 0 0 0 0 0 0 0 0 0 false false false`
 
 details:
 * `position (required)` - block position in three number.
 * `check state` - check blockstate same. if `false`, effect will be invalid when the block change. If `true`, effect will also be invalid when its states changed. `[default value: false]`
 
 ### Binding Entities
-format: `/photon fx fxFile entity entities(entity selector) [offset(3*number)] [delay] [force death] [allow multi]`
+format: `/photon fx fxFile entity entities(entity selector) [offset(3*number)] [rotation(3*number)] [scale(3*number)] [delay] [force death] [allow multi]`
 
-example: `/photon fx photon:fire entity @e[type=minecraft:minecart, distance=..1] 0 0.5 0 0 false false false`
+example: `/photon fx photon:fire entity @e[type=minecraft:minecart, distance=..1] 0 0.5 0 0 0 0 0 0 0 0 false false false`
 
 details:
 * `entities (required)` - entities selector as vanilla command.
