@@ -19,7 +19,7 @@ details:
 ### Binding a Block 
 format: `/photon fx fxFile block position(3*number) [offset(3*number)][rotation(3*number)] [scale(3*number)] [delay] [force death] [allow multi] [check state]`
 
-example: `/photon fx photon:fire block ~ ~ ~ 0 0 0 0 0 0 0 0 0 0 false false false`
+example: `/photon fx photon:fire block ~ ~ ~ 0 0 0 0 0 0 1 1 1 0 false false false`
 
 details:
 * `position (required)` - block position in three number.
@@ -28,7 +28,7 @@ details:
 ### Binding Entities
 format: `/photon fx fxFile entity entities(entity selector) [offset(3*number)] [rotation(3*number)] [scale(3*number)] [delay] [force death] [allow multi]`
 
-example: `/photon fx photon:fire entity @e[type=minecraft:minecart, distance=..1] 0 0.5 0 0 0 0 0 0 0 0 false false false`
+example: `/photon fx photon:fire entity @e[type=minecraft:minecart, distance=..1] 0 0.5 0 0 0 0 1 1 1 0 false false false`
 
 details:
 * `entities (required)` - entities selector as vanilla command.
