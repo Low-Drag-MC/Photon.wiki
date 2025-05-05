@@ -40,4 +40,19 @@ details:
   - `look` head looking direction
   - `xrot` body rotation directyon
 
+## Remove Commands
+
+details:
+* `force [default value: false]` - whether to remove all particles directly when the bound object invalid or natural death. for example, rendering and ticking immediately when the block invalid.
+* `location [default value: -]` - specify the fx location to remove.
+
+### Remove FX from a Block 
+format: `/photon fx remove block position(3*number) [force] [location]`
+
+example: `/photon fx remove block true`
+
+### Remove FX from entities 
+format: `/photon fx remove entity entities(entity selector) [force] [location]`
+
+example: `/photon fx remove entity @e[type=pig]`
 
