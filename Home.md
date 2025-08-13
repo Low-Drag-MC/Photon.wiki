@@ -1,5 +1,7 @@
 Welcome to the Photon wiki!
 
+# Photon2 Wiki [here](http://127.0.0.1:8000/Low-Drag-MC/photon2/)
+
 ### How to use the photon?
 
 Step1: Open the particle editor by `/photon particle_editor`
